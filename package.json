@@ -15,8 +15,7 @@
     "kill": "npx kill-port 3001",
     "lint:fix": "yarn run lint -- --fix",
     "format": "prettier --write \"{,!(node_modules)/**/}*.js\"",
-    "prepare": "husky",
-    "preinstall": "node dist/setup.js"
+    "prepare": "husky"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.0",
